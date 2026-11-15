@@ -102,3 +102,15 @@
 .topic-card:last-child:nth-child(odd) {
   grid-column: 1 / -1;
 }
+
+/* Locked courses: on their own subdomain, for invited users (sign-in required). */
+.locked-label {
+  width: 100%;
+  max-width: 640px;
+  margin: 24px 0 4px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  text-align: left;
+}

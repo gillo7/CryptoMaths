@@ -31,6 +31,16 @@ function Home() {
         ))}
       </nav>
 
+      <p className="locked-label">Locked courses</p>
+      <nav className="topics" aria-label="Locked courses">
+        <a href="https://appliedcrypto.cryptomaths.org" className="topic-card">
+          Applied Cryptography
+        </a>
+        <a href="https://canton.cryptomaths.org" className="topic-card">
+          Canton Network
+        </a>
+      </nav>
+
       <hr className="home-divider" />
 
       <Link to="/about" className="about-link">

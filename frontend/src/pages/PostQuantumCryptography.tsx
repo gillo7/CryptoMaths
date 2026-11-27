@@ -60,6 +60,65 @@ function PostQuantumCryptography() {
       </section>
 
       <section>
+        <h2>Harvest Now, Decrypt Later</h2>
+        <p>
+          Nobody knows when the CRQC will arrive, but the threat is
+          already real today. An adversary doesn't need a quantum
+          computer now to benefit from one later: they can record
+          encrypted traffic today, TLS sessions, key exchanges, emails,
+          and simply store it. The day a CRQC exists, they break the key
+          exchange and decrypt it all. This is "harvest now, decrypt
+          later", and it means any secret that must stay confidential
+          for years is already at risk. That is why the migration to
+          post-quantum key exchange is happening now, well ahead of the
+          machine.
+        </p>
+        <h3>Trust Now, Forge Later</h3>
+        <p>
+          Harvest now, decrypt later is an attack on confidentiality, so
+          it mostly leaves signatures alone. The signature in a TLS
+          handshake only has to hold up during the handshake itself: if
+          someone forges ML-DSA or ECDSA in 2035, they can't go back and
+          impersonate a server in a session that finished in 2026. That
+          is why everyone migrated key exchange first, and why
+          signatures could wait.
+        </p>
+        <p>
+          There is an important exception, sometimes called "trust now,
+          forge later". It covers signatures that keep being trusted
+          long after they are made:
+        </p>
+        <ul>
+          <li>
+            Firmware and secure boot keys. A root public key burned into
+            the ROM of an IoT device with a 15-year lifespan: if it's
+            ECDSA and a quantum computer arrives in year 10, an attacker
+            can sign malicious firmware the device will accept, and the
+            trust anchor can't be patched.
+          </li>
+          <li>
+            Root and intermediate CA keys, with long validity periods.
+          </li>
+          <li>
+            Code signing, documents and contracts: anything where the
+            signature must still prove authenticity or non-repudiation
+            years later.
+          </li>
+        </ul>
+        <p>
+          So the accurate version is: harvest now, decrypt later doesn't
+          apply to signatures, but forge-later applies to any signature
+          or public key that must stay trusted past the arrival of a
+          quantum computer. For constrained devices, that makes the boot
+          and firmware key a decision made at deployment, not one to
+          migrate later. It's also why the NSA's CNSA 2.0 pushes the
+          stateful hash-based schemes, LMS and XMSS, for firmware
+          signing early: verifying them is cheap, even on a
+          microcontroller.
+        </p>
+      </section>
+
+      <section>
         <h2>NIST Standardisation</h2>
         <p>
           NIST has therefore launched a competition, in the AES-style,

@@ -26,6 +26,8 @@ import FnDsa from './pages/FnDsa'
 import FrodoKem from './pages/FrodoKem'
 import Hybrid from './pages/Hybrid'
 import Tls from './pages/Tls'
+import CryptoMigration from './pages/CryptoMigration'
+import CryptoMigrationServer from './pages/CryptoMigrationServer'
 import ScrollToTop from './ScrollToTop'
 import { topics } from './topics'
 
@@ -38,6 +40,7 @@ const CUSTOM_TOPIC_SLUGS = new Set([
   'certificates',
   'post-quantum-cryptography',
   'tls',
+  'crypto-migration',
 ])
 
 function App() {
@@ -89,6 +92,11 @@ function App() {
         <Route path="/post-quantum-cryptography/frodokem" element={<FrodoKem />} />
         <Route path="/post-quantum-cryptography/hybrid" element={<Hybrid />} />
         <Route path="/tls" element={<Tls />} />
+        <Route path="/crypto-migration" element={<CryptoMigration />} />
+        <Route
+          path="/crypto-migration/:server"
+          element={<CryptoMigrationServer />}
+        />
         {topics
           .filter((topic) => !CUSTOM_TOPIC_SLUGS.has(topic.slug))
           .map((topic) => (

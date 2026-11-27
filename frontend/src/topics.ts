@@ -12,4 +12,5 @@ export const topics: Topic[] = [
   { slug: 'certificates', name: 'Certificates' },
   { slug: 'post-quantum-cryptography', name: 'Post-Quantum Cryptography' },
   { slug: 'tls', name: 'TLS' },
+  { slug: 'crypto-migration', name: 'Crypto Migration' },
 ]

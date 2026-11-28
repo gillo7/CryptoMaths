@@ -41,9 +41,17 @@
   color: var(--text-h);
 }
 
-.crypto-migration-page .migration-level {
+.crypto-migration-page .code-block-scroll {
+  max-height: 360px;
+  overflow: auto;
+}
+
+.crypto-migration-page .code-block pre {
   margin: 0;
-  color: var(--text);
-  font-family: var(--heading);
-  font-size: 14px;
+}
+
+.crypto-migration-page .mosca-formula {
+  align-self: center;
+  font-size: 22px;
+  padding: 14px 28px;
 }

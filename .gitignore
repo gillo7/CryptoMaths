@@ -11,3 +11,7 @@ backend/*/node_modules/
 
 # Local office documents
 *.odt
+
+# CBOM toolkit: downloaded tools and raw scan output (published CBOMs live in cbom/cboms/)
+cbom/tools/
+cbom/out/

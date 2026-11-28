@@ -1,0 +1,716 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:d46c5db0-9eab-4f1d-a808-7d457fc9bbca",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T15:50:30+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "cbomkit-theia"
+        },
+        {
+          "type": "application",
+          "name": "cbomkit-action"
+        },
+        {
+          "type": "application",
+          "name": "ssh-audit"
+        },
+        {
+          "type": "application",
+          "name": "testssl.sh"
+        },
+        {
+          "type": "application",
+          "name": "deps_inventory.py"
+        },
+        {
+          "type": "application",
+          "name": "merge_cbom.py"
+        }
+      ]
+    },
+    "component": {
+      "type": "device",
+      "name": "bonjourscotland",
+      "bom-ref": "host:bonjourscotland"
+    }
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#protocol",
+      "name": "TLS bonjourscotland:443",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "TLS1.2,TLS1.3",
+          "cipherSuites": [
+            {
+              "name": "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+              "identifiers": [
+                "xc02c"
+              ]
+            },
+            {
+              "name": "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+              "identifiers": [
+                "xcca9"
+              ]
+            },
+            {
+              "name": "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+              "identifiers": [
+                "xc02b"
+              ]
+            },
+            {
+              "name": "TLS_AES_256_GCM_SHA384",
+              "identifiers": [
+                "x1302"
+              ]
+            },
+            {
+              "name": "TLS_CHACHA20_POLY1305_SHA256",
+              "identifiers": [
+                "x1303"
+              ]
+            },
+            {
+              "name": "TLS_AES_128_GCM_SHA256",
+              "identifiers": [
+                "x1301"
+              ]
+            }
+          ],
+          "cryptoRefArray": [
+            "tls://bonjourscotland:443#key-agree:prime256v1",
+            "tls://bonjourscotland:443#key-agree:secp384r1",
+            "tls://bonjourscotland:443#key-agree:secp521r1",
+            "tls://bonjourscotland:443#key-agree:X25519",
+            "tls://bonjourscotland:443#key-agree:X448",
+            "tls://bonjourscotland:443#key-agree:ffdhe2048",
+            "tls://bonjourscotland:443#key-agree:ffdhe3072",
+            "tls://bonjourscotland:443#key-agree:ffdhe4096",
+            "tls://bonjourscotland:443#key-agree:ffdhe6144",
+            "tls://bonjourscotland:443#key-agree:ffdhe8192",
+            "tls://bonjourscotland:443#signature:ECDSA+SHA512",
+            "tls://bonjourscotland:443#signature:ECDSA+SHA384",
+            "tls://bonjourscotland:443#signature:ECDSA+SHA256",
+            "tls://bonjourscotland:443#signature:ECDSA+SHA224",
+            "tls://bonjourscotland:443#ae:TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+            "tls://bonjourscotland:443#ae:TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+            "tls://bonjourscotland:443#ae:TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+            "tls://bonjourscotland:443#ae:TLS_AES_256_GCM_SHA384",
+            "tls://bonjourscotland:443#ae:TLS_CHACHA20_POLY1305_SHA256",
+            "tls://bonjourscotland:443#ae:TLS_AES_128_GCM_SHA256"
+          ]
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#key-agree:prime256v1",
+      "name": "prime256v1",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#key-agree:secp384r1",
+      "name": "secp384r1",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#key-agree:secp521r1",
+      "name": "secp521r1",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#key-agree:X25519",
+      "name": "X25519",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#key-agree:X448",
+      "name": "X448",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#key-agree:ffdhe2048",
+      "name": "ffdhe2048",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#key-agree:ffdhe3072",
+      "name": "ffdhe3072",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#key-agree:ffdhe4096",
+      "name": "ffdhe4096",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#key-agree:ffdhe6144",
+      "name": "ffdhe6144",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#key-agree:ffdhe8192",
+      "name": "ffdhe8192",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "key-agree"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#signature:ECDSA+SHA512",
+      "name": "ECDSA+SHA512",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#signature:ECDSA+SHA384",
+      "name": "ECDSA+SHA384",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#signature:ECDSA+SHA256",
+      "name": "ECDSA+SHA256",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#signature:ECDSA+SHA224",
+      "name": "ECDSA+SHA224",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#ae:TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+      "name": "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#ae:TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+      "name": "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#ae:TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+      "name": "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#ae:TLS_AES_256_GCM_SHA384",
+      "name": "TLS_AES_256_GCM_SHA384",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "symmetric"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#ae:TLS_CHACHA20_POLY1305_SHA256",
+      "name": "TLS_CHACHA20_POLY1305_SHA256",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "symmetric"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#ae:TLS_AES_128_GCM_SHA256",
+      "name": "TLS_AES_128_GCM_SHA256",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "symmetric"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#cert-sig:ECDSA with SHA384",
+      "name": "ECDSA with SHA384",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#cert-key-algo:EC P-256",
+      "name": "EC P-256",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "parameterSetIdentifier": "P-256"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#cert-key",
+      "name": "EC P-256 public key",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "relatedCryptoMaterialProperties": {
+          "type": "public-key",
+          "algorithmRef": "tls://bonjourscotland:443#cert-key-algo:EC P-256",
+          "size": 256
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "tls://bonjourscotland:443#cert",
+      "name": "bonjourscotland.ddns.net",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {
+          "subjectName": "bonjourscotland.ddns.net",
+          "issuerName": "YE2 (Let's Encrypt from US)",
+          "notValidBefore": "2026-11-23 10:16",
+          "notValidAfter": "2027-02-21 10:16",
+          "signatureAlgorithmRef": "tls://bonjourscotland:443#cert-sig:ECDSA with SHA384",
+          "certificateFormat": "X.509",
+          "subjectPublicKeyRef": "tls://bonjourscotland:443#cert-key"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "tls://bonjourscotland:443"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "cryptomigration:pqc",
+          "value": "classical"
+        },
+        {
+          "name": "tls:cert_signatureAlgorithm",
+          "value": "ECDSA with SHA384"
+        },
+        {
+          "name": "tls:cert_keySize",
+          "value": "EC 256 bits (curve P-256)"
+        }
+      ]
+    }
+  ]
+}

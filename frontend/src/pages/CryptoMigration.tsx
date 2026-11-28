@@ -224,37 +224,28 @@ function CryptoMigration() {
         <ul>
           <li>
             <strong>T, the timeline risk:</strong> Mosca's inequality turned
-            into a ratio, (x + y) / z. Below 1, you are ahead of the threat.
-            Above 1, you're late.
+            into a ratio, r = (x + y) / z, then passed through an S-shaped
+            curve. When x + y equals z exactly, T is 0.5; the further past the
+            line you are, the closer T gets to 1.
           </li>
           <li>
             <strong>S, the sensitivity:</strong> how much harm a leak would
-            do, from Low to Critical.
+            do, from Low (0.25) to Critical (1).
           </li>
           <li>
-            <strong>E, the exposure:</strong> how vulnerable the cryptography
-            protecting it is, and how easily its traffic can be harvested.
+            <strong>E, the exposure:</strong> two things multiplied together.
+            Is the asset protected by RSA, elliptic curves or Diffie-Hellman
+            (1), or by post-quantum cryptography (0)? And how easily can its
+            traffic or data be harvested?
           </li>
         </ul>
         <p>
-          Each one gets a weight, and the weighted sum is the score. The
-          beauty of it is that you can finally rank a whole estate: which
-          server do we migrate first, and why?
-        </p>
-        <p>
-          I couldn't resist pushing it one step further myself. The weak spot
-          of both Mosca and QARS is z: nobody knows when a CRQC will arrive,
-          so z is, at the end of the day, an educated guess. But there is a
-          date that everyone does know: the compliance deadline. Governments
-          have now published theirs (the UK's NCSC wants priority migrations
-          done by 2031 and everything by 2035), and missing them comes with
-          very real consequences. So in my own version, z becomes the
-          earliest published deadline that applies to you: no more guessing,
-          just a date written down in black and white. The sensitivity comes
-          from where the asset sits (its NIS2 sector, and its layer in the
-          business), the exposure from what protects it today, and the three
-          get the same weight, because no standard says one should count
-          more than another.
+          Each one gets a weight, the three weights add up to 1, and the
+          weighted sum is the score. By default, all three count the same, but
+          the paper suggests profiles: a bank cares most about time and
+          sensitivity, a cloud service about exposure. The beauty of it is
+          that you can finally rank a whole estate: which server do we migrate
+          first, and why?
         </p>
         <p>Select your own values, and look at the score:</p>
         <QarsCalculator />

@@ -122,6 +122,7 @@ function CryptoMigration() {
       </Link>
 
       <h1>CBOM, Risk and Migration</h1>
+      <p className="chapter-tagline">This is where crypto becomes real!</p>
 
       <section>
         <p>

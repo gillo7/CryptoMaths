@@ -177,6 +177,26 @@ function PostQuantumCryptography() {
           found to fail in the future, a reasonable level of security is
           still guaranteed by the secure and tested elliptic curve.
         </p>
+        <p>
+          Hybrids actually reached our daily lives well before the NIST
+          standards did, through a scheme few people have heard of: NTRU
+          Prime. It descends from NTRU, one of the very first
+          post-quantum schemes (Hoffstein, Pipher and Silverman, 1996),
+          and was designed in 2016 by Daniel J. Bernstein, Tanja Lange
+          and colleagues. Like ML-KEM it is lattice-based, but it
+          deliberately uses a polynomial ring with less mathematical
+          structure, trading a little speed for a lower risk of that
+          structure ever being exploited. NIST kept it as a round 3
+          alternate but didn't select it. Yet, paired with X25519 as
+          sntrup761x25519, it became OpenSSH's default key exchange in
+          version 9.0, in April 2022, years before ML-KEM was even
+          standardised. So if you have used SSH between two up-to-date
+          machines since then, you have most likely been using
+          post-quantum cryptography without knowing it! OpenSSH has
+          since switched to the standard mlkem768x25519 (the default
+          since version 10.0), but sntrup761 is still offered on plenty
+          of servers.
+        </p>
       </section>
 
       <section>
